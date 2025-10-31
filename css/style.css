@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1440px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+body {
+    background-color: #121517;
+    font-family: sans-serif;
+    color: white;
+}
+
+nav {
+    display: flex;
+    margin-top: 48px;
+    align-items: center;
+}
+
+
+
+.menu {
+    margin-left: 130px;
+    display: flex;
+    gap: 97px;
+    transition: all .4 ease;
+}
+
+.menu a:hover {
+    color: #35C66B;
+    transform: scale(1.1);
+}
+
+.link {
+    text-decoration: none;
+    color: #D9D9D9;
+}
+
+.header-center {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.header-center__left h1 {
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 109px;
+    margin-top: 80px;
+}
+
+.header-center__left span {
+    color: #35C66B;
+}
+
+.img {
+    margin-top: 20px;
+
+}
+
+.ellipses2 {
+    position: absolute;
+    top: 240px;
+    right: -200px;
+    z-index: -1;
+}
+
+.tolqin {
+    position: absolute;
+    top: 240px;
+    right: -230px;
+    z-index: -1;
+}
+
+.header-center__text p {
+    margin-top: 60px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 163%;
+}
+
+.one {
+    padding: 20px 79px;
+    background-color: #35C66B;
+    color: #D9D9D9;
+    border: none;
+    border-radius: 80px;
+    font-weight: 639;
+    font-size: 24px;
+    line-height: 146%;
+    letter-spacing: -2%;
+
+}
+
+.two {
+    padding: 20px 55px;
+    color: #D9D9D9;
+    background-color: black;
+    border-radius: 80px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 146%;
+    letter-spacing: -3%;
+
+}
+
+.header-center__btns {
+margin-top: 60px;
+display: flex;
+gap: 20px;
+}
+
+
+
+.white-cards{
+width: 1030px;
+height: 372px;
+background-color: #FBFBFB;
+margin: 0 auto;
+margin-top: 80px;
+border-radius: 46px;
+position: relative;
+display: flex;
+justify-content: space-between;
+ padding: 15px 78px 20px 78px;
+}
+.wehave{
+position: absolute;
+top: -87px;
+left: -90px;
+}
+.white-cards__box{
+text-align: center;
+}
+.white-cards__box h3{
+color: #121517;
+font-size: 32px;
+}
+.white-cards__box p{
+color: #121517;
+line-height: 25px;
+font-weight: 400;
+font-size: 20.13px;
+line-height: 163%;
+text-align: center;
+}
+
+
+.delicius{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.delicious-title{
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.delicious-title span {
+    color: #35C66B;
+}
+
+.delicious-text{
+    margin: 63px 0;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--secondary);
+}
+
+.process{
+    position: relative;
+    width: 447px;
+    height: 275px;
+    background-image: url("../img/asael-pena-n-HtQS7IgU4-unsplash\ 2.png");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.process-btn{
+    padding: 20px 50px;
+    background-color: #35C66B;
+    border-radius: 80px;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.process-img{
+    position: absolute;
+    z-index: -1;
+    top: -244px;
+    right: -110px;
+}
+
+
+main span {
+    color: #35C66B;
+}
+
+.pronducts-h h1 {
+    font-weight: 800;
+}
+
+.pronducts-h {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 300px;
+}
+.products-wrap{
+    margin-top: 40px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.pronducts-h p {
+    font-size: 14px;
+}
+
+.products-wrap__card{
+    width: 277px;
+    height: 554px;
+    border: 1px solid #DADADA;
+    border-radius: 16px;
+    padding: 20px 28px;
+    text-align: center;
+}
+
+.products-img img {
+    margin-top: -50px;
+    margin-left: -35px;
+}
+
+.products-wrap__card h3 {
+    font-size: 32px;
+    margin-top: -30px;
+}
+
+.products-wrap__card p {
+    font-size: 20px;
+    margin-top: 18px;
+    color: var(--secondary);
+}
+
+.products-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.products-text span {
+    margin-top: -30px;
+}
+
+.btn-product {
+    background-color: #35C66B;
+    border-radius: 59px;    
+    border: none;
+    color: #D9D9D9;
+    font-family: sans-serif;
+    padding: 15px 30px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.mimi_img {
+    position: absolute;
+    right: 560px;
+    top: 2640px;
+}
+
+.top-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.top-text span {
+    color: #35C66B;
+}
+
+.top-text h1 {
+    font-weight: 900;
+}
+
+.events-images {
+    display: flex;
+    gap: 500px;
+}
+
+.coffee-one {
+    background-image: url(/img/alex-haney-CAhjZmVk5H4-unsplash\ 1.png);
+    font-weight: 300;
+}
+
+.coffee-one button {
+     height: 70px;
+    width: 180px;
+    background-color: #35C66B;
+    border-radius: 59px;    
+    border: none;
+    color: #D9D9D9;
+    font-family: sans-serif;
+    padding: 15px 30px;
+    cursor: pointer; 
+}
